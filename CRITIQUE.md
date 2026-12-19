@@ -2,7 +2,7 @@
 
 Reviewed: `anthropics/rattle` at commit `3237c1496bb7566637d2bacf51c67d8c984d4e56` ("Initial release", 2026-12-17 10:59 PST), the only commit in the repository.
 
-This fork exists to hold this critique. Nothing else in the tree is changed.
+This fork exists to hold this critique and a second, independently written one in `CRITIQUE-CODEX.md`. Nothing else in the tree is changed.
 
 Labels used below:
 
